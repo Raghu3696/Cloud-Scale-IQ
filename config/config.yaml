@@ -1,0 +1,32 @@
+# AI Auto-Scaler Configuration
+
+# Scaling Constraints
+scaling:
+  min_instances: 1
+  max_instances: 10
+  cooldown_seconds: 60  # Minimum time between scaling actions
+
+# Thresholds
+thresholds:
+  scale_up_cpu: 75.0     # Scale up when predicted CPU exceeds this
+  scale_down_cpu: 30.0   # Scale down when predicted CPU below this
+  min_confidence: 0.65   # Minimum confidence to trigger scaling
+
+# Prediction Settings
+prediction:
+  window_size: 10        # Number of metrics to use for prediction
+  
+# Monitoring
+monitoring:
+  default_interval: 10   # Seconds between metric collections
+  metrics_history_size: 100
+
+# API Settings
+api:
+  host: "0.0.0.0"
+  port: 8000
+  
+# Logging
+logging:
+  log_file: "logs/scaling_decisions.log"
+  console_output: true
