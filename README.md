@@ -1,4 +1,4 @@
-# 🚀 AI-Driven Auto-Scaler
+# 🚀 Cloud-Scale-IQ
 
 An intelligent auto-scaling service that uses machine learning to predict infrastructure load and make autonomous scaling decisions. Built for demonstrating TPM/AI PM capabilities with zero UI fluff—pure backend engineering + AI judgment.
 
