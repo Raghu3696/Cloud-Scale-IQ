@@ -1,27 +1,27 @@
-# 🚀 Cloud-Scale-IQ
+#  Cloud-Scale-IQ
 
 An intelligent auto-scaling service that uses machine learning to predict infrastructure load and make autonomous scaling decisions. Built for demonstrating TPM/AI PM capabilities with zero UI fluff—pure backend engineering + AI judgment.
 
-## 🎯 What It Does
+##  What It Does
 
 - **Collects Metrics**: Simulates cloud infrastructure metrics (CPU, memory, requests/sec, response time)
 - **Predicts Load**: Uses time-series ML to forecast future resource usage
 - **Auto-Scales**: Makes intelligent scaling decisions with confidence scores
 - **Logs Everything**: Tracks all decisions like: `Scaled from 2 → 4 instances (confidence: 87%)`
 
-## ✨ Features
+##  Features
 
-- 🤖 **ML-Based Predictions**: Linear regression with trend analysis
-- 📊 **Confidence Scores**: Every decision includes confidence percentage
-- 🔄 **Cooldown Logic**: Prevents rapid scaling oscillations
-- 📈 **Pattern Analysis**: Detects traffic patterns and volatility
-- 🛡️ **Smart Constraints**: Min/max instance limits with safety checks
-- 📝 **Comprehensive Logging**: All decisions logged with reasoning
-- 🌐 **REST API**: Full API for integration and monitoring
-- 💻 **CLI Tool**: Easy command-line interface
-- 🧪 **Testing Tools**: Built-in load spike simulator
+-  **ML-Based Predictions**: Linear regression with trend analysis
+-  **Confidence Scores**: Every decision includes confidence percentage
+-  **Cooldown Logic**: Prevents rapid scaling oscillations
+-  **Pattern Analysis**: Detects traffic patterns and volatility
+-  **Smart Constraints**: Min/max instance limits with safety checks
+-  **Comprehensive Logging**: All decisions logged with reasoning
+-  **REST API**: Full API for integration and monitoring
+-  **CLI Tool**: Easy command-line interface
+-  **Testing Tools**: Built-in load spike simulator
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 ┌─────────────────┐
@@ -48,7 +48,7 @@ An intelligent auto-scaling service that uses machine learning to predict infras
 └─────────────────┘
 ```
 
-## 📦 Installation
+##  Installation
 
 ### Prerequisites
 - Python 3.8+
@@ -72,7 +72,7 @@ pip install -r requirements.txt
 python autoscaler.py --help
 ```
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Option 1: API Server Mode (Recommended)
 
@@ -106,7 +106,7 @@ Run continuous auto-scaling without API:
 python autoscaler.py monitor --interval 10
 ```
 
-## 📖 CLI Commands
+##  CLI Commands
 
 | Command | Description | Example |
 |---------|-------------|---------|
@@ -119,7 +119,7 @@ python autoscaler.py monitor --interval 10
 | `stats` | View statistics | `python autoscaler.py stats` |
 | `spike` | Simulate load spike | `python autoscaler.py spike --duration 5` |
 
-## 🌐 REST API Endpoints
+##  REST API Endpoints
 
 ### Core Endpoints
 
@@ -178,21 +178,21 @@ curl -X POST http://localhost:8000/simulate/spike \
 curl -X POST http://localhost:8000/simulate/reset
 ```
 
-## 📊 Example Output
+##  Example Output
 
 ### Scaling Decision Log
 ```
-📈 [2024-02-10T14:23:45] SCALE_UP
+ [2024-02-10T14:23:45] SCALE_UP
   Instances: 2 → 3
   Reason: High predicted CPU (78.5%), trend: increasing
   Predicted CPU: 78.5% | Trend: increasing | Confidence: 87%
 
-✅ [2024-02-10T14:24:55] MAINTAIN
+ [2024-02-10T14:24:55] MAINTAIN
   Instances: 3 → 3
   Reason: Cooldown active (45s / 60s)
   Predicted CPU: 76.2% | Trend: stable | Confidence: 82%
 
-📉 [2024-02-10T14:30:15] SCALE_DOWN
+ [2024-02-10T14:30:15] SCALE_DOWN
   Instances: 3 → 2
   Reason: Low predicted CPU (28.3%), trend: decreasing
   Predicted CPU: 28.3% | Trend: decreasing | Confidence: 91%
@@ -215,7 +215,7 @@ curl -X POST http://localhost:8000/simulate/reset
 }
 ```
 
-## 🧪 Testing & Demonstration
+##  Testing & Demonstration
 
 ### Test Scenario 1: Load Spike Response
 ```bash
@@ -250,7 +250,7 @@ curl -X POST http://localhost:8000/scale && \
 curl http://localhost:8000/decisions
 ```
 
-## ⚙️ Configuration
+##  Configuration
 
 Edit `config/config.yaml` to customize:
 
@@ -266,7 +266,7 @@ thresholds:
   min_confidence: 0.65
 ```
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 ai-autoscaler/
@@ -286,7 +286,7 @@ ai-autoscaler/
 └── README.md                # This file
 ```
 
-## 🔧 How It Works
+##  How It Works
 
 ### 1. Metrics Collection
 Simulates realistic cloud metrics with:
@@ -314,7 +314,7 @@ Decision logic:
 - Confidence threshold requirement
 - Comprehensive logging
 
-## 🎓 Why This Project?
+##  Why This Project?
 
 Perfect for **Technical Product Managers** and **AI Product Managers** because:
 
@@ -325,7 +325,7 @@ Perfect for **Technical Product Managers** and **AI Product Managers** because:
 5. **API-First**: Integration-ready design
 6. **Well-Documented**: Clear decisions and reasoning
 
-## 🚀 Future Enhancements
+##  Future Enhancements
 
 - [ ] Multiple cloud provider integrations (AWS, GCP, Azure)
 - [ ] Advanced ML models (LSTM, Prophet)
@@ -336,15 +336,15 @@ Perfect for **Technical Product Managers** and **AI Product Managers** because:
 - [ ] Multi-region support
 - [ ] A/B testing framework for scaling algorithms
 
-## 📝 License
+##  License
 
 MIT License - feel free to use for your portfolio!
 
-## 🤝 Contributing
+##  Contributing
 
 This is a portfolio/demonstration project, but suggestions welcome!
 
-## 📧 Contact
+##  Contact
 
 Add your contact information here for GitHub profile.
 
